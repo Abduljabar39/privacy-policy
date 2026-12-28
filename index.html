@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Digital Miyanji</title>
+  <style>
+    :root {
+      --bg: #f4f7f5;
+      --card: #ffffff;
+      --text: #1c2824;
+      --muted: #52635d;
+      --accent: #0f765a;
+      --border: #dce5e1;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0c1613;
+        --card: #13221d;
+        --text: #edf4f1;
+        --muted: #a6b8b1;
+        --accent: #34c298;
+        --border: #233a32;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 20px 14px 48px;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 22px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent);
+      border: 1px solid var(--accent);
+      border-radius: 999px;
+      padding: 3px 12px;
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 24px;
+      color: var(--accent);
+    }
+    .meta {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 22px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 14px;
+    }
+    h2 {
+      font-size: 17px;
+      margin: 22px 0 8px;
+      color: var(--text);
+    }
+    p, li {
+      font-size: 14.5px;
+      color: var(--muted);
+      margin: 6px 0;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 6px 0 12px;
+    }
+    .note {
+      background: rgba(15, 118, 90, 0.08);
+      border-left: 3px solid var(--accent);
+      padding: 12px 14px;
+      border-radius: 8px;
+      margin: 14px 0;
+      font-size: 14px;
+      color: var(--text);
+    }
+    a { color: var(--accent); }
+    footer {
+      margin-top: 28px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <span class="badge">Digital Miyanji</span>
+    <h1>Privacy Policy</h1>
+    <div class="meta">
+      <strong>App:</strong> Sajdah Time &amp; Qibla / Banni Pachchham Namaz Time Table<br />
+      <strong>Package ID:</strong> com.digitalmiyanji.banninamaz<br />
+      <strong>Developer:</strong> Digital Miyanji (Abduljabar Hasan Sama), Kutch, Gujarat, India<br />
+      <strong>Effective Date:</strong> December 28, 2026
+    </div>
+
+    <div class="note">
+      <strong>Summary:</strong> This app is offline-first and 100% ad-free. We do not require an account, do not run tracking analytics, do not display ads, and do not collect or sell your personal data.
+    </div>
+
+    <h2>1. Information We Do Not Collect</h2>
+    <p>We do not operate any backend server or user-account system for this app. We do not collect, store on our servers, rent, or sell your name, phone number, email address, contacts, photos, bank details, or UPI/card credentials.</p>
+
+    <h2>2. Location Permission (Optional — On-Device Only)</h2>
+    <p>If you choose <strong>Auto GPS Location</strong>, the app requests Android location permission (<code>ACCESS_COARSE_LOCATION</code> / <code>ACCESS_FINE_LOCATION</code>) solely <strong>on your device</strong> to calculate local Islamic prayer times and Qibla direction.</p>
+    <ul>
+      <li>Your GPS coordinates are <strong>never sent</strong> to Digital Miyanji servers or shared with third parties.</li>
+      <li>Location is completely optional. You can use the built-in <strong>Manual City Search</strong> or the saved <strong>Banni Pachchham (Kutch)</strong> local preset without granting location access.</li>
+    </ul>
+
+    <h2>3. Alarms, Notifications &amp; Device Permissions</h2>
+    <p>Certain optional permissions are used strictly to deliver core prayer-time features locally on your device:</p>
+    <ul>
+      <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Displays prayer reminders, Azan notifications, and the Stop Azan control.</li>
+      <li><strong>Exact Alarms (<code>USE_EXACT_ALARM</code> / <code>SCHEDULE_EXACT_ALARM</code>):</strong> Ensures Azan alarms and reminders trigger accurately at prayer times.</li>
+      <li><strong>Do Not Disturb Access (<code>ACCESS_NOTIFICATION_POLICY</code> — optional):</strong> Used only when you enable <em>Auto Silent During Salah</em> (to silence calls/notifications after Azan and restore your previous sound state) or to ensure Azan alarms sound reliably.</li>
+      <li><strong>Foreground Service, Wake Lock &amp; Boot Receiver:</strong> Keeps Azan audio playing reliably when the screen is off and reschedules alarms after a device restart.</li>
+      <li><strong>Magnetometer / Compass Sensors:</strong> Used locally on-device solely to show the Qibla direction.</li>
+    </ul>
+
+    <h2>4. Local Storage &amp; Data Deletion</h2>
+    <p>All app settings (selected city/preset, calculation method, madhhab, Hijri adjustment, time format, language, theme, font style, manual prayer time offsets, and Auto Silent settings) and any PDF books you choose to download are stored privately inside the app on your device.</p>
+    <p>Because we have no user accounts or developer servers, you can delete all app data at any time by clearing the app's storage in Android Settings or uninstalling the app.</p>
+
+    <h2>5. Optional Online Features &amp; Third-Party Services</h2>
+    <p>Core prayer times, Qibla, Azan alarms, Dua &amp; Hadith, and saved timetable features work offline. The following optional features use the internet only when you open or tap them:</p>
+    <ul>
+      <li><strong>Google Play Billing (Optional Support):</strong> Voluntary one-time support purchases inside <em>Support Digital Miyanji</em> are processed exclusively by Google Play under the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>. We never receive or store payment card, bank, or UPI credentials.</li>
+      <li><strong>Islamic Books Library (Archive.org):</strong> When you voluntarily tap <em>Download</em> on a book, the PDF file is downloaded directly from <a href="https://archive.org/about/policies.php" target="_blank" rel="noopener">Internet Archive (archive.org)</a> into private app storage. You can delete downloaded books inside the app at any time.</li>
+      <li><strong>Video Guides (YouTube):</strong> Practical prayer/Wudu video guides are embedded from YouTube and load only when you tap to watch, subject to <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google / YouTube's Privacy Policy</a>.</li>
+      <li><strong>Feedback &amp; Sharing:</strong> Sharing timetables/duas or sending feedback opens your device's own email or share app only at your request.</li>
+    </ul>
+
+    <h2>6. Advertising</h2>
+    <p>This app contains <strong>no advertisements</strong> and does not include any ad networks or advertising tracking SDKs.</p>
+
+    <h2>7. Children's Privacy</h2>
+    <p>This app is a general Islamic utility and does not knowingly collect personal information from children under 13 (or under the applicable age in your country).</p>
+
+    <h2>8. Prayer Time Calculation Notice</h2>
+    <p>Astronomical prayer times and Hijri dates are calculated offline for convenience and may vary slightly from local mosque schedules or moon sighting announcements. Users can adjust timings manually within the app.</p>
+
+    <h2>9. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy as the app evolves. Any updates will be published on this same page with a revised Effective Date.</p>
+
+    <h2>10. Contact Us</h2>
+    <p>If you have any questions about this Privacy Policy, please contact:<br />
+      <strong>Digital Miyanji</strong><br />
+      Email: <a href="mailto:digitalmiyanji@gmail.com">your-email@gmail.com</a><br />
+      Location: Kutch, Gujarat, India
+    </p>
+
+    <footer>&copy; 2026 Digital Miyanji. All rights reserved.</footer>
+  </div>
+</body>
+</html>
